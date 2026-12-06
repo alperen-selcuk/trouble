@@ -1,6 +1,6 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
-# Only stable v3.24 repos are used; edge/testing is pinned with the @testing tag
+# Only stable v3.25 repos are used; edge/testing is pinned with the @testing tag
 # and used solely for packages that do not exist in stable (swaks).
 RUN set -ex \
     && echo "@testing https://dl-cdn.alpinelinux.org/alpine/edge/testing" >> /etc/apk/repositories \
