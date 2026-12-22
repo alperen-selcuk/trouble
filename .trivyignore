@@ -1,0 +1,5 @@
+# False positive: the fix is upstream Net::SSLeay 2.00 ("versions before 2.00
+# are affected"). Alpine's secdb records the fixed version as 2.0.0-r0, and apk
+# version ordering puts the installed 2.00-r0 below 2.0.0-r0, so Trivy keeps
+# flagging the already-fixed package. Remove once the secdb entry is corrected.
+CVE-2026-92292
